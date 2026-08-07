@@ -7,7 +7,7 @@ public class GameCode{
         JFrame window = new JFrame();
         window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         window.setResizable(false);
-        window.setTitle("Swrbi!");
+        window.setTitle("Shiro");
 
         GamePanel game = new GamePanel();
         window.add(game);
