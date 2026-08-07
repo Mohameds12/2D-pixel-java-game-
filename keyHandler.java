@@ -27,9 +27,9 @@ public class keyHandler implements KeyListener{
     }
 
     @Override
-    public void keyReleased(KeyEvent e) {
+    public void keyReleased(KeyEvent event) {
        
-        int code = e.getKeyCode();
+        int code = event.getKeyCode();
         if(code == KeyEvent.VK_W){
             upPressed = false;
         }
